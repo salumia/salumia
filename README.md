@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi 👋 I'm Nitin Saluja
 
-<!--
-**salumia/salumia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder & CEO at Trigvent Solutions | Leading Software Development & Digital Transformation Expert | AI, SaaS, Marketplaces, EdTech, Cloud & More
 
-Here are some ideas to get you started:
+We help startups build scalable SaaS platforms, AI applications, and marketplaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Expertise
+
+- React
+- Next.js
+- Node.js
+- Python
+- AI Integrations
+- AWS
+- PostgreSQL
+- MongoDB
+
+## 🌟 Products
+
+- Groupleads
+- Sendtric
+- Chatsilo
+- DootBuddy
+
+## 📫 Connect
+
+Website: https://trigvent.com
+
+LinkedIn: https://www.linkedin.com/in/nitinsaluja/
+
+Email: nitinsaluja@trigvent.com
